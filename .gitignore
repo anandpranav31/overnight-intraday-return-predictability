@@ -1,0 +1,16 @@
+data/
+results_research/
+results_monthly_validation/
+
+*.csv
+*.csv.gz
+*.parquet
+*.zip
+*.log
+
+.env
+.pgpass
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.venv/
